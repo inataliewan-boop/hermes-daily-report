@@ -3,209 +3,244 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>保险行业洞察日报 2026-11-29</title>
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<title>Hermes保险行业洞察日报 · 2026-11-30</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
-:root{--bg:#faf8f3;--card-bg:#fefcf7;--text:#3d2b1f;--text2:#6b5b4f;--accent:#c4956a;--accent-light:#e8d5c0;--border:#e0d6c8;--tag-bg:#f0e6d8}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.75;padding:24px 16px}
-.container{max-width:900px;margin:0 auto}
-header{text-align:center;padding:28px 16px 20px}
-h1{font-size:26px;letter-spacing:1px}
-.date-badge{display:inline-block;background:var(--tag-bg);color:var(--text2);border-radius:20px;padding:4px 18px;font-size:13px;margin-top:10px}
-.subtitle{color:var(--text2);font-size:14px;margin-top:8px}
-.card{background:var(--card-bg);border:1px solid var(--border);border-radius:14px;padding:22px 24px;margin-bottom:20px;box-shadow:0 2px 8px rgba(61,43,31,0.05)}
-.card h2{font-size:19px;margin-bottom:14px;padding-bottom:10px;border-bottom:2px solid var(--accent-light)}
-.item{margin-bottom:16px;padding-left:14px;border-left:3px solid var(--accent-light)}
-.item:last-child{margin-bottom:0}
-.item b{color:var(--text)}
-.item p{font-size:14.5px;color:var(--text2);margin-top:4px}
-.sow{display:block;margin-top:6px;font-size:13.5px;color:var(--text);background:var(--tag-bg);border-radius:8px;padding:6px 10px}
-.src{font-size:12px;margin-top:6px;display:block}
-.src a{color:var(--accent);text-decoration:none}
-.chart-box{margin:14px 0;height:300px}
-.note{font-size:12.5px;color:var(--text2)}
-.overview li{margin:8px 0 8px 18px;font-size:14.5px}
-footer{text-align:center;color:var(--text2);font-size:12.5px;padding:20px 10px 30px;border-top:1px solid var(--border);margin-top:10px}
-@media(max-width:600px){.card{padding:16px}h1{font-size:22px}.chart-box{height:260px}}
+:root{--bg:#faf8f3;--card-bg:#fefcf7;--text:#3d2b1f;--text-secondary:#6b5b4f;--accent:#c4956a;--accent-light:#e8d5c0;--border:#e0d6c8;--tag-bg:#f0e6d8;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.8;}
+.container{max-width:900px;margin:0 auto;padding:24px 16px 56px;}
+.header{background:linear-gradient(135deg,#fefcf7 0%,#f3e9db 100%);border:1px solid var(--border);border-radius:18px;padding:32px 28px;text-align:center;margin-bottom:24px;}
+.header h1{font-size:26px;letter-spacing:1px;margin-bottom:8px;}
+.header .sub{color:var(--text-secondary);font-size:14px;}
+.header .badge{display:inline-block;background:var(--tag-bg);color:var(--accent);border-radius:20px;padding:3px 14px;font-size:12px;margin-top:10px;font-weight:600;}
+.section{background:var(--card-bg);border:1px solid var(--border);border-radius:16px;padding:24px 26px;margin-bottom:20px;box-shadow:0 2px 10px rgba(61,43,31,.04);}
+.section h2{font-size:19px;padding-bottom:10px;border-bottom:2px solid var(--accent-light);margin-bottom:16px;letter-spacing:.5px;}
+.item{padding:12px 0;border-bottom:1px dashed var(--border);}
+.item:last-child{border-bottom:none;}
+.item .it-title{font-weight:700;font-size:15.5px;margin-bottom:4px;}
+.item p{font-size:14px;color:var(--text);margin:4px 0;}
+.sowhat{background:#f7efe4;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:8px 12px;font-size:13.5px;color:#7a5c3e;margin-top:8px;}
+.sowhat b{color:var(--accent);}
+.src{font-size:12px;color:var(--text-secondary);margin-top:6px;}
+.src a{color:var(--accent);text-decoration:none;border-bottom:1px dotted var(--accent);}
+.tag{display:inline-block;background:var(--tag-bg);color:#8a6d4b;border-radius:12px;padding:1px 10px;font-size:11.5px;margin-right:6px;font-weight:600;}
+.ov-item{display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--border);font-size:14.5px;}
+.ov-item:last-child{border-bottom:none;}
+.ov-item .no{flex:none;width:24px;height:24px;border-radius:50%;background:var(--accent-light);color:#7a5c3e;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:3px;}
+.chart-box{background:#fffdf9;border:1px solid var(--border);border-radius:12px;padding:18px 14px 8px;margin:14px 0;}
+.chart-box h4{font-size:14px;color:var(--text-secondary);text-align:center;margin-bottom:6px;font-weight:600;}
+.chart-wrap{position:relative;height:280px;}
+.footer{text-align:center;color:var(--text-secondary);font-size:12.5px;padding:20px 10px;line-height:2;}
+.footer a{color:var(--accent);}
+@media(max-width:640px){.header h1{font-size:21px}.section{padding:18px 16px}.chart-wrap{height:240px}}
 </style>
 </head>
 <body>
 <div class="container">
-<header>
-<h1>🏥 保险行业洞察日报</h1>
-<div class="date-badge">2026年11月29日 · 星期日</div>
-<div class="subtitle">聚焦健康险 · 监管 / 产品 / 运营 / 精算 · Hermes 出品</div>
-</header>
 
-<div class="card">
-<h2>📊 今日概览</h2>
-<ul class="overview">
-<li>前三季度保险业原保费5.26万亿元，同比+0.9%，行业进入低速稳增阶段</li>
-<li>保协首发商业医疗保险示范条款与健康险药品保障清单（首版57种药品）</li>
-<li>水滴联合24家险企发布《带病体保险创新研究报告2026》，AI+人工协同成共识</li>
-<li>2027年度各地惠民保密集上新：特色药清单扩充+精细化差异化定价</li>
-<li>短期健康险赔付率低位徘徊，费用结构与定价安全边际是两大隐性杠杆</li>
-</ul>
+<div class="header">
+<h1>🏥 Hermes 保险行业洞察日报</h1>
+<div class="sub">2026年11月30日 · 星期一 · 聚焦健康险</div>
+<div class="badge">行业基本盘 · 惠民保缩表 · 创新药目录衔接 · 众安动态</div>
 </div>
 
-<div class="card">
+<div class="section">
+<h2>📊 今日概览</h2>
+<div class="ov-item"><div class="no">1</div><div>前三季度保险业保费5.26万亿(+0.9%)，手续费佣金支出降5.2%，"报行合一"降本成效落地</div></div>
+<div class="ov-item"><div class="no">2</div><div>惠民保正常运营产品降至196款、年内仅新增6款，从增量扩张正式转入存量精耕</div></div>
+<div class="ov-item"><div class="no">3</div><div>商保创新药目录承接面揭晓：惠民保特药产品目录药品覆盖率最高达100%，2027迎衔接大年</div></div>
+<div class="ov-item"><div class="no">4</div><div>众安尊享e生系列上半年保费同比增超60%，平价补充医疗需求刚性凸显</div></div>
+<div class="ov-item"><div class="no">5</div><div>监管通报八类保险不当销售行为要求自查整改；国家医保局上线"连续用药管理"</div></div>
+</div>
+
+<div class="section">
 <h2>📋 行业动态</h2>
 <div class="item">
-<b>① 前三季度行业保费5.26万亿元，同比+0.9%</b>
-<p>中国保险行业协会11月10日发布会披露：2026年前三季度原保费收入5.26万亿元，同比增长0.9%；赔款与给付支出1.94万亿元，同比增长3.9%。财产险公司保费1.40万亿元（+2.0%），人身险公司约3.86万亿元（据总量与财险增速推算，增速约0.4%）。</p>
-<span class="sow">💡 So What：行业整体进入低速稳增阶段，规模导向进一步弱化；健康险作为结构性高增长赛道（安联预测未来十年年均+8.1%）的战略价值更加突出。</span>
-<span class="src">📎 <a href="http://finance.people.com.cn/n1/2026/1111/c1004-40831982.html">人民网</a> · 2026-11-11 ｜ <a href="https://finance.china.com/jinrong/13004689/20261111/49861582.html">蓝鲸新闻/中华网</a> · 2026-11-11</span>
+<div class="it-title">1. 前三季度行业基本盘：保费微增、赔付跑赢、费用大降 <span class="tag">数据</span></div>
+<p>中保协2026年度第三次例行新闻发布会披露：前三季度保险业原保费收入<b>5.26万亿元，同比+0.9%</b>；赔款与给付支出<b>1.94万亿元，同比+3.9%</b>；手续费及佣金支出<b>同比-5.2%</b>（财产险公司-3.1%、人身险公司-6.4%）。人身险公司积累的寿险和长期健康险责任准备金已超<b>28万亿元，较年初+12.7%</b>。另据金融监管总局三季度指标：保险公司及保险资管公司总资产<b>44.6万亿元，较年初+8%</b>。</p>
+<div class="sowhat"><b>So What：</b>费用端降了5.2%，但赔付端增速(3.9%)明显跑赢保费端(0.9%)——费用腾挪出来的空间正被赔付吞噬，健康险"控赔付率"仍是四季度主战场。责任准备金+12.7%意味着存量长期健康险负债在快速累积，未来服务与理赔体验的兑现压力同步上升。</div>
+<div class="src">📎 <a href="https://finance.cctv.com/2026/11/11/ARTI2sR7kRVC62Bt5ETwB95L261111.shtml" target="_blank">央视网·前三季度保险市场运行平稳</a> · 2026-11-11 ｜ <a href="https://news.cctv.com/2026/11/20/ARTIaKu3ylklNiCWXqawWncx261120.shtml" target="_blank">央视网·三季度监管指标</a> · 2026-11-20 ｜ <a href="https://finance.sina.cn/2026-11-12/detail-iniyniex1250426.d.html" target="_blank">21世纪经济报道</a> · 2026-11-12</div>
+<div class="chart-box">
+<h4>图1 · 2026前三季度保险业核心指标同比增速（%）</h4>
+<div class="chart-wrap"><canvas id="chart1"></canvas></div>
+</div>
 </div>
 <div class="item">
-<b>② 保协首发商业医疗保险示范条款 + 商业健康保险药品保障清单</b>
-<p>同场发布会上，保协健康险专委会主任委员、太平洋健康总经理尚教研发布商业医疗保险示范条款及药品保障清单，供行业参照使用；后续将建立示范条款及药品清单动态调整机制，深化与卫健、医保部门协作。据行业解读，首版药品清单收录57种药品和1种医疗器械。</p>
-<span class="sow">💡 So What：医疗险条款规范性与创新药可及性双提升。对产品上架审核、条款对标是直接指引；特药责任设计建议紧跟清单动态更新节奏，建立产品责任迭代窗口。</span>
-<span class="src">📎 <a href="http://finance.people.com.cn/n1/2026/1111/c1004-40831982.html">人民网</a> · 2026-11-11 ｜ <a href="https://www.linkedin.com/pulse/two-lists-one-market-what-chinas-new-commercial-vctye">LinkedIn行业解读</a> · 2026-11</span>
+<div class="it-title">2. 预定利率研究值降至1.9%，产品年内不"降息" <span class="tag">负债端</span></div>
+<p>人身险预定利率研究值降至1.9%，但年内未触发产品切换条件，"降息"暂缓；同期2%存款重现市场，"开门红"预期或受影响。</p>
+<div class="sowhat"><b>So What：</b>利率下行通道未变，长期储蓄型产品吸引力承压，反而强化"保障+健康管理"型健康险的相对卖点——健康险销售话术可弱化收益对比、强化保障杠杆。</div>
+<div class="src">📎 <a href="https://zhuanlan.zhihu.com/p/2103130065370363640" target="_blank">13精周报（知乎专栏）</a> · 2026-11-09</div>
 </div>
 <div class="item">
-<b>③ 前三季度手续费及佣金支出同比降5.2%</b>
-<p>财产险公司下降3.1%，人身险公司下降6.4%（协会发布会数据）。</p>
-<span class="sow">💡 So What：费用管控持续见效，费用率下行让出的空间有望向产品性价比与赔付率改善传导——对以赔付率为核心指标的健康险条线是个有利的外部条件。</span>
-<span class="src">📎 <a href="https://finance.china.com/jinrong/13004689/20261111/49861582.html">蓝鲸新闻/中华网</a> · 2026-11-11</span>
+<div class="it-title">3. 八部门支持金融保险服务出口，上海国际再保险中心提速 <span class="tag">政策面</span></div>
+<p>八部门联合发文支持金融保险服务出口，明确加快上海国际再保险中心建设；同期快讯提到银行理财净值波动使部分网点银保产品咨询需求增加。</p>
+<div class="sowhat"><b>So What：</b>银保渠道咨询升温提示"存款客户保障需求外溢"，银保渠道健康险转化窗口值得关注；再保险能力建设是中长期供给侧变量。</div>
+<div class="src">📎 <a href="https://caifuhao.eastmoney.com/news/20261126182959704186030" target="_blank">东方财富·行业要点</a> · 2026-11-26</div>
 </div>
-<div class="chart-box"><canvas id="c1"></canvas></div>
-<p class="note">注：人身险公司保费为总量减财险推算值；增速数据来自协会发布会披露。</p>
+<div class="item">
+<div class="it-title">4. 北京普惠健康保新增17种特药，最高报销65% <span class="tag">惠民保</span></div>
+<p>北京普惠健康保责任扩容：新增17种特药纳入保障，最高报销比例65%，延续惠民保"特药责任升级"的主流迭代路径。</p>
+<div class="sowhat"><b>So What：</b>头部惠民保仍在"待遇加码"，与全国性"收窄保障"趋势分化——特药责任是少数仍在做加法的模块，与商保创新药目录联动是明确方向。</div>
+<div class="src">📎 <a href="https://zhuanlan.zhihu.com/p/2103130065370363640" target="_blank">13精周报（知乎专栏）</a> · 2026-11-09</div>
+</div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>🏛️ 政策新规</h2>
 <div class="item">
-<b>① 财险产品开发新规11月1日起施行</b>
-<p>金融监管总局修订发布财产保险公司产品开发相关规范：列示八类禁止开发情形；增设附加险专章，要求附加险必须是对主险内容的扩展，严禁无关保障搭售、拆分搭售；要求公司建立产品开发管理制度，成立由主要负责人牵头的产品管理委员会，压实条款费率法律责任。</p>
-<span class="sow">💡 So What：虽针对财险条款，但「产品管理委员会+禁止情形清单」的制度化思路对健康险产品全生命周期管理（开发-审核-停售）有直接参照价值，可作为内部流程对标基准。</span>
-<span class="src">📎 <a href="https://finance.sina.com.cn/wm/2026-10-10/doc-iniutcvr7463902.shtml">新浪财经</a> · 2026-10-10 ｜ <a href="https://finance.sina.com.cn/roll/2026-10-10/doc-iniutqmf2088667.shtml">新浪财经（附加险解读）</a> · 2026-10-10</span>
+<div class="it-title">1. 金融监管总局通报八类保险不当销售行为，要求自查整改 <span class="tag">销售合规</span></div>
+<p>金融监管总局通报八类保险不当销售行为，要求险企与中介机构对照自查整改，聚焦销售环节的误导与不规范操作，覆盖产品说明、信息披露、销售话术等环节。</p>
+<div class="sowhat"><b>So What：</b>销售整治从"报行合一"的费用端延伸到"话术与披露"的行为端。健康险线上素材、私域社群话术、客服SOP都值得对照自查——运营侧每一条推送文案都是合规对象。</div>
+<div class="src">📎 <a href="https://caifuhao.eastmoney.com/news/20261126182959704186030" target="_blank">东方财富·行业要点</a> · 2026-11-26</div>
 </div>
 <div class="item">
-<b>② 监管密集回应健康险建言，5年累计赔付近2万亿元</b>
-<p>金融监管总局将全国人大代表健康险相关建议列为重要建议办理，并披露：过去5年商业健康保险累计赔付近2万亿元，积累用于未来赔付的长期健康险责任准备金2.79万亿元。</p>
-<span class="sow">💡 So What：健康险仍是监管优先方向，带病体保障、创新药支付等供给缺口有望获政策持续加持，产品创新空间明确。</span>
-<span class="src">📎 <a href="http://finance.people.com.cn/BIG5/n1/2026/0307/c1004-40676730.html">人民网（两会报道）</a> · 2026-03-07</span>
+<div class="it-title">2. 国家医保局上线"连续用药管理"，医生授权可查既往用药 <span class="tag">医保数据</span></div>
+<p>国家医保局上线"连续用药管理"功能，支持医生经授权查看患者既往用药记录，慢病连续处方管理进一步数字化。</p>
+<div class="sowhat"><b>So What：</b>医保侧用药数据打通是带病体保险的底层利好——核保端"健康告知失真"与理赔端"重复用药欺诈"的数据基础在完善，未来带病体产品可以更敢放开病种。</div>
+<div class="src">📎 <a href="https://caifuhao.eastmoney.com/news/20261126182959704186030" target="_blank">东方财富·行业要点</a> · 2026-11-26</div>
+</div>
+<div class="item">
+<div class="it-title">3. 费用分摊监管要求落地，精算师协会发布《财产保险公司费用分摊指引》 <span class="tag">财务合规</span></div>
+<p>金融监管总局办公厅11月6日发文消除人为操纵财险公司费用分摊；中国精算师协会配套发布《财产保险公司费用分摊指引》，组织行业费用分摊管理规范建设与数据治理。</p>
+<div class="sowhat"><b>So What：</b>费用真实性监管再收紧，费用归集粗放、渠道费用回流等操作空间被压缩——倒逼竞争回归产品与服务本身。</div>
+<div class="src">📎 <a href="https://www.163.com/dy/article/LBQBT7CI05568W0A.html" target="_blank">网易订阅·费用分摊指引答记者问</a> · 2026-11-15</div>
 </div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>🔮 前沿趋势</h2>
 <div class="item">
-<b>① 德勤《2026年全球保险行业展望》：AI进入代理式阶段</b>
-<p>生成式AI与代理式AI（Agentic AI）成为推动保险行业转型新阶段的核心动力；多数头部保司聚焦投资回报明确、风险可控的AI实用场景，亚太头部险企已落地智能核保、智能理赔等应用。</p>
-<span class="sow">💡 So What：AI投入进入「算ROI」阶段，健康险条线选场景应优先核保风控、理赔审核等可量化降本环节。</span>
-<span class="src">📎 <a href="https://www.deloitte.com/cn/zh/Industries/insurance/perspectives/2026-insurance-industry-outlook.html">德勤中国</a> · 2026</span>
+<div class="it-title">1. 惠民保"缩表"进行时：运营产品降至196款，正式进入存量精耕期 <span class="tag">惠民保</span></div>
+<p>复旦大学许闲教授团队《2026年城市定制型商业医疗保险（惠民保）知识图谱》显示：截至2026年8月31日，全国累计推出惠民保产品<b>325款</b>；年内新增仅<b>6款</b>（分布河北、江西、新疆、甘肃、辽宁），年内停售<b>18款</b>，累计停售达<b>129款</b>，正常运营产品降至<b>196款</b>。参保结构上，中老年人和带病人群成为参保主力；为防风险，多地收窄保障——降低报销比例、提高免赔额。</p>
+<div class="sowhat"><b>So What：</b>"产品数量缩表+参保结构老化"双重信号：惠民保不再是增量故事，而是"存量盘子的续保与赔付经营"故事。对保司与服务商，价值创造点从"新开一城"转向"把存量城市做深"——健康体留存、责任动态调优、购药理赔体验是三大抓手。</div>
+<div class="src">📎 <a href="https://finance.eastmoney.com/a/202611273941970131.html" target="_blank">东方财富</a> · 2026-11-27 ｜ <a href="https://news.ifeng.com/c/8yMbzcdVjky" target="_blank">凤凰网</a> · 2026-11-26 ｜ <a href="http://www.news.cn/20261125/8fdda70496b64d5495d8dd486c6bea10/c.html" target="_blank">新华网</a> · 2026-11-25</div>
+<div class="chart-box">
+<h4>图2 · 2026年惠民保产品格局（款）</h4>
+<div class="chart-wrap"><canvas id="chart2"></canvas></div>
+</div>
 </div>
 <div class="item">
-<b>② 安联报告：中国健康险未来十年年均增速8.1%领跑全球</b>
-<p>《2026年安联全球保险业发展报告》预计中国保险市场年均增速7.3%领跑全球，其中健康险未来十年预计以8.1%的年均增长率成为最具活力的业务领域；驱动因素为人口老龄化、医疗成本攀升、公共医疗体系承压。</p>
-<span class="sow">💡 So What：健康险长期增长逻辑未变，短期增速放缓（+2.0%）反而是布局带病体、带病人群精细运营的窗口期。</span>
-<span class="src">📎 <a href="https://finance.cctv.com/2026/07/06/ARTIQVWh6jmwSXCuVd8bJJCe260706.shtml">央视网财经</a> · 2026-07-06</span>
+<div class="it-title">2. 商保创新药目录衔接率揭晓：特药类惠民保覆盖率最高100%，2027迎衔接大年 <span class="tag">创新药</span></div>
+<p>同一《图谱》显示：在含特药责任的产品中，全部单一版本惠民保至少纳入1款商保创新药目录药品，覆盖率达<b>100%</b>；升级版、基础版覆盖率分别为<b>97.6%</b>和<b>85.2%</b>。承接方式两类：目录药品直接列名进既有特药责任（上海"沪惠保"典型）、通过新产品/新版本承接（金华"婺新保"典型）。各地惠民保需等待自身年度更新周期完成调整，<b>2027年将步入目录衔接新阶段</b>。</p>
+<div class="sowhat"><b>So What：</b>创新药目录→惠民保的传导是"错峰落地"的：2026年底到2027年初的各地换版窗口，是特药责任升级、购药渠道对接、直付理赔改造的集中施工期——提前备好"目录药品×本地产品结构"对照方案，就能在换版窗口抢到先发。</div>
+<div class="src">📎 <a href="http://www.news.cn/20261125/8fdda70496b64d5495d8dd486c6bea10/c.html" target="_blank">新华网</a> · 2026-11-25 ｜ <a href="https://m.sohu.com/a/1105258934_632979" target="_blank">搜狐财经</a> · 2026-11-23</div>
 </div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>🏢 保司动态</h2>
 <div class="item">
-<b>① 中国人寿：已打造超500个AI智能体</b>
-<p>应用于销售服务、运营作业和风险管控；销售端打造「AI私教」培训体系，客户端基于大模型对意外险、重疾险进行责任解读。</p>
-<span class="src">📎 <a href="http://finance.people.com.cn/n1/2026/0828/c1004-40788240.html">人民网</a> · 2026-08-28</span>
+<div class="it-title">1. 众安在线逆势增长：尊享e生系列上半年保费同比增超60% <span class="tag">众安</span><span class="tag">百万医疗</span></div>
+<p>雅虎财经香港分析：消费信心趋弱背景下，家庭减少换车等非必要支出、回避投机性金融产品，转向基本保障——平价补充医疗保险需求旺盛。众安依托数码分销的低成本结构主打大众市场低价保单，其<b>尊享e生医疗险系列2026年上半年保费收入同比增长超过60%</b>。</p>
+<div class="sowhat"><b>So What：</b>"消费降级≠保障降级"在众安身上得到验证：产品直接回应迫切健康需求时，用户仍愿付费。运营启示两条——①尊享e生大盘高增长意味着海量新客进入生命周期，首年用户的续保经营与加保引导是下一波价值挖潜主阵地；②"平价刚需"心智下，营销素材宜突出保障杠杆而非增值服务堆砌。</div>
+<div class="src">📎 <a href="https://hk.finance.yahoo.com/news/%E4%BD%8E%E5%83%B9%E4%BF%9D%E9%9A%9C%E9%9C%80%E6%B1%82%E4%B8%8D%E6%B8%9B-%E7%9C%BE%E5%AE%89%E5%9C%A8%E7%B6%AB%E9%80%8B%E5%8B%A2%E5%A2%9E%E9%95%B7-040318218.html" target="_blank">雅虎财经香港</a> · 2026-11-04</div>
 </div>
 <div class="item">
-<b>② 众安在线：自营渠道保费占比21.1%，私域2000+用户标签</b>
-<p>2025年自营渠道总保费75.57亿元，占总保费21.1%，付费用户人均保单数增至1.9张；公域AIGC批量生产科普内容，私域以2000+用户标签精细化运营；150+体育赛事合作深化「运动+保险」品牌；生态合作伙伴超300家。</p>
-<span class="sow">💡 So What：自营渠道占比提升+用户标签精细化是「去中介化」的标准路径，人均保单数是交叉销售质量的直观指标，可作内部对标。</span>
-<span class="src">📎 <a href="https://cn.investing.com/news/stock-market-news/article-3269591">智通财经</a> · 2026</span>
+<div class="it-title">2. 水滴保带病体"产品宇宙"：累计上线147款带病体创新产品 <span class="tag">带病体</span></div>
+<p>《带病体保险创新研究报告（2026）》披露：水滴保已构建覆盖银发、亚健康、泛病、癌症、母婴五大人群的8大产品系列，2026年累计上线<b>147款</b>带病体保险创新产品，其中<b>135款支持免健康告知、130款为老年友好产品</b>；长期险配齐医疗险、重疾险、失能险"免健康告知三板斧"。</p>
+<div class="sowhat"><b>So What：</b>免健告产品规模化供给后，竞争焦点从"能不能买"转向"赔得好不好、续得下去吗"——带病体客群的理赔服务与续保体验正成为下一阶段的差异化战场。</div>
+<div class="src">📎 <a href="https://finance.sina.com.cn/money/bank/2026-11-27/doc-inkaewtz3098569.shtml" target="_blank">新浪财经</a> · 2026-11-27</div>
 </div>
 <div class="item">
-<b>③ 保险AI军备竞赛：健康险/财险强于寿险</b>
-<p>行业观察显示，AI成果集中爆发于财险与健康险的核保、理赔、定价、风控等数据密集环节；寿险因高度储蓄化数据经验弱，AI进展慢；获客端（最难啃的环节）尚无公司通过AI展现破局路径。</p>
-<span class="src">📎 <a href="https://caifuhao.eastmoney.com/news/20261012191833159418790">东方财富财富号</a> · 2026-10-12</span>
+<div class="it-title">3. 人保财险以财险公司代表身份参与医疗险示范条款制定 <span class="tag">行业基建</span></div>
+<p>中保协2025年6月启动医疗险示范条款与商保药品推荐清单制定，人保财险作为行业财险公司代表参加健康险示范专项工作组，全面参与条款制定，协助推进规范化、标准化、通俗化。</p>
+<div class="sowhat"><b>So What：</b>短期健康险（财险公司主力盘子）被纳入示范条款统一框架，条款理解与销售合规成本全行业下降，中小公司跟进标准化红利的门槛降低。</div>
+<div class="src">📎 <a href="https://app.xinhuanet.com/news/article.html?articleId=202611264089c593ee32435b9ff658b73499a56b" target="_blank">新华网客户端</a> · 2026-11-26</div>
 </div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>💡 产品亮点</h2>
 <div class="item">
-<b>① 平安健康险首款免健告医疗险「平安e生保·全民版2026」</b>
-<p>目标人群：非标体与亚健康大众客群。设计：免除健康告知+服务×保险模式。差异化：以「风控与普惠平衡」为卖点，承接十年非标路线（2017单病种→2021慢病系列→2024易保全服务→2026全民版免健告）。</p>
-<span class="sow">💡 So What：免健告从「单病种/慢病人群」走向「全民」，责任设计与理赔数据闭环能力成为分水岭——免健告≠无风控，而是把风控前移到责任设计。</span>
-<span class="src">📎 <a href="https://health.pingan.com/health_new/news/articles/14411518807585708479">平安健康险官网</a> · 2026-11</span>
+<div class="it-title">好医保·中老年长期医疗（2026版）：把"既往症除外"的硬边界做成"进展可赔" <span class="tag">产品拆解</span></div>
+<p><b>目标人群：</b>70周岁以下中老年及慢病/结节人群——首次投保年龄最高70岁；高血压、糖尿病（无并发症）及乳腺、甲状腺、肺三大结节符合健告即可投保。<b>设计差异：</b>带病投保后，条款约定内的疾病进展与并发症可赔付；部分结节患者后续进展为癌症，符合约定可赔（投保前已确诊疾病仍属既往症除外）。<b>市场意义：</b>承接"好医保·长期医疗（旗舰版2026）"的健康体终身锁定逻辑，向老年与带病体延伸，构成"防癌干预+带病进展保障"产品矩阵。</p>
+<div class="sowhat"><b>So What：</b>"带病可保"行业已卷起来，真正的分水岭在"带病可赔"的边界设计——健告宽松度×进展赔付范围的组合，才是逆选择风险与客群包容度的精算平衡点，值得同类产品对标拆解。</div>
+<div class="src">📎 <a href="https://www.163.com/dy/article/L485FSNA05565ZS2.html" target="_blank">网易订阅·好医保双品升级</a> · 2026年（产品资料）</div>
 </div>
 <div class="item">
-<b>② 水滴保「带病体产品宇宙」：147款新品+适老化服务联盟</b>
-<p>8大产品系列覆盖银发、亚健康、泛病、癌症、母婴五大人群；2026年累计上线147款带病体创新产品，其中135款免健康告知、130款老年友好；长期险配齐医疗险、重疾险、失能险的「免健康告知三板斧」，短险上线「全家保」医疗方案；联合24家险企发起「适老化服务联盟」。</p>
-<span class="sow">💡 So What：免健告产品供给激增，同质化临近，下一阶段竞争焦点将从「能不能投保」转向「理赔体验+健康服务」。</span>
-<span class="src">📎 <a href="http://jjckb.xinhuanet.com/20261127/b65681198671409a86b301b0ee816db0/c.html">经济参考报</a> · 2026-11-27</span>
+<div class="it-title">浙江惠民保"分层选缴"样本：特药设15万上限，赔付率稳定在87%左右 <span class="tag">产品精算</span></div>
+<p>浙江惠民保针对高赔付特药（如"法布赞"）设置每年15万元理赔上限，整体赔付率控制在<b>87%左右</b>；2026年全省<b>102.48万人获赔，人均赔付3049元</b>。其可持续性建立在三个前提：保费体量接近全国五分之一、金华/丽水/杭州续保率超九成的健康体留存、五年数据积累与持续精算投入——方案难以简单复制。</p>
+<div class="sowhat"><b>So What：</b>同样是"收窄保障"，浙江是精算驱动的分层设计而非一刀切收缩。对比沪惠保"获赔超1000元即算既往症"的争议条款，差异在于是否保留"高风险高缴费、低风险低缴费"的对价公平——这是惠民保责任设计的方法论分野。</div>
+<div class="src">📎 <a href="https://www.163.com/dy/article/L5M5A45605567M2L.html" target="_blank">网易订阅·惠民保分层运营分析</a> · 2026年</div>
 </div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>👥 消费者洞察</h2>
 <div class="item">
-<b>① AI核保的「拒保瞬间」是流失高危时刻</b>
-<p>水滴研究院调研：75.8%的带病体用户用过AI保险服务，其中34.5%遇到过机械或模板化回答；若AI拒保或加费，54.1%的用户会先找人工，94.6%更愿意选择AI与人工配合的服务模式。</p>
-<span class="sow">💡 So What：智能核保的拒保/加费节点直接决定转化成败——纯AI拒保=流失，AI+人工协同=挽留机会。与核保失败挽留弹窗思路一致，可在AI拒保时刻设计人工介入通道。</span>
-<span class="src">📎 <a href="https://finance.sina.com.cn/money/bank/2026-11-27/doc-inkaewtz3098569.shtml">新浪财经</a> · 2026-11-27</span>
+<div class="it-title">1. 消费审慎但保障刚需化：家庭转向基本保障，平价医疗险需求旺盛 <span class="tag">需求趋势</span></div>
+<p>雅虎财经分析：面对地产市场低迷与经济不确定性，中国家庭减少非必要支出、避开投机性金融产品，转向必要性高的基本保障；医疗成本上升促使家庭寻找可靠财务保障以补充国家基本医保，"只要保单直接回应迫切而重要的健康需求，消费者仍愿意掏钱"。</p>
+<div class="sowhat"><b>So What：</b>消费者"更谨慎地买保障"意味着决策链路变长、比价变多——转化运营要从"冲动型收割"转向"信任型培育"：条款对比可视化、理赔案例真实化、客服专业度外显。</div>
+<div class="src">📎 <a href="https://hk.finance.yahoo.com/news/%E4%BD%8E%E5%83%B9%E4%BF%9D%E9%9A%9C%E9%9C%80%E6%B1%82%E4%B8%8D%E6%B8%9B-%E7%9C%BE%E5%AE%89%E5%9C%A8%E7%B6%AB%E9%80%8B%E5%8B%A2%E5%A2%9E%E9%95%B7-040318218.html" target="_blank">雅虎财经香港</a> · 2026-11-04</div>
 </div>
 <div class="item">
-<b>② 4亿带病体：从「保健康人」到「保人健康」</b>
-<p>惠民保开路+政策明确鼓励带病体、创新药、罕见病产品创新，2026年带病体保险赛道进入密集产品发布期。</p>
-<span class="src">📎 <a href="https://finance.sina.cn/2026-05-25/detail-inhzcpic4916825.d.html">新浪财经</a> · 2026-05-25</span>
+<div class="it-title">2. 带病体AI服务渗透75.8%，94.6%用户期待"AI+人工"协同 <span class="tag">AI服务</span></div>
+<p>《带病体保险创新研究报告（2026）》调研：<b>75.8%</b>的带病体用过AI保险服务，其中<b>34.5%</b>遇到过机械或模板化回答；若AI拒保或加费，<b>54.1%</b>的用户会先找人工，<b>94.6%</b>更愿选择AI与人工配合。报告建议建立"AI+人工"协同闭环：常见问题AI快速响应，复杂健康异常、拒保加费、理赔争议保留人工复核通道。</p>
+<div class="sowhat"><b>So What：</b>对带病体人群，AI拒保/加费的"坏消息时刻"是流失高危点——智能核保的拒保出口必须接人工挽留动线（二次健告、转投更宽松产品、除外承保方案），否则免健告产品的获客红利会在服务端漏掉。</div>
+<div class="src">📎 <a href="https://finance.sina.com.cn/money/bank/2026-11-27/doc-inkaewtz3098569.shtml" target="_blank">新浪财经</a> · 2026-11-27</div>
 </div>
-<div class="chart-box"><canvas id="c2"></canvas></div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>🎯 市场机会</h2>
 <div class="item">
-<b>① 药品保障清单动态调整机制 → 特药责任迭代窗口</b>
-<p>保协明确建立示范条款与药品清单动态调整机制、深化与卫健医保协作。紧跟清单更新的特药险/百万医疗外购药责任可形成「清单发布-责任迭代-卖点传播」的快速响应节奏。</p>
+<div class="it-title">机会一：惠民保年度更新窗口=创新药目录落地通道，特药责任升级服务是先行者红利</div>
+<p>各地惠民保按自身年度周期承接商保创新药目录（沪惠保"直接列名"、婺新保"新版承接"两种模式已跑通）。围绕目录落地，责任升级测算、DTP药房网络对接、特药直付理赔改造、患者教育内容等配套服务存在明确需求。</p>
+<div class="sowhat"><b>So What：</b>2026年末-2027年是各地惠民保集中换版期，现在着手准备"目录药品×本地产品结构"对照方案，即可在换版窗口拿到运营承接与责任升级的先发身位。</div>
+<div class="src">📎 <a href="http://www.news.cn/20261125/8fdda70496b64d5495d8dd486c6bea10/c.html" target="_blank">新华网</a> · 2026-11-25</div>
 </div>
 <div class="item">
-<b>② 适老化+带病体双主线：服务标准先发者定义行业</b>
-<p>24家险企组建适老化服务联盟，AI降低投保门槛+适老服务补「最后一公里」；服务标准尚未固化，先发布局者有机会定义行业标准。</p>
-<span class="src">📎 <a href="http://jjckb.xinhuanet.com/20261127/b65681198671409a86b301b0ee816db0/c.html">经济参考报</a> · 2026-11-27</span>
+<div class="it-title">机会二：医保"连续用药管理"数据基建完善，带病体风控产品化窗口打开</div>
+<p>医保局连续用药管理使既往用药可查（医生授权），叠加中保协药品清单与精算成本表，带病体产品的核保风控与理赔反欺诈有了行业级数据底座。</p>
+<div class="sowhat"><b>So What：</b>风控能力决定带病体产品的病种开放度——率先把用药数据合规接入核保/反欺诈流程的团队，可在同等赔付率预算下放开更多病种，直接转化为获客宽度优势。</div>
+<div class="src">📎 <a href="https://caifuhao.eastmoney.com/news/20261126182959704186030" target="_blank">东方财富</a> · 2026-11-26 ｜ <a href="https://c.m.163.com/news/a/LBJPQJK50514CQIE.html" target="_blank">网易·药品保障成本表</a> · 2026-11-12</div>
 </div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>📱 用户运营专栏</h2>
 <div class="item">
-<b>① AI+人工协同闭环：把「拒保瞬间」变成挽留触点</b>
-<p>水滴报告提出的方法论：常见问题由AI快速响应，复杂健康异常、拒保加费、理赔争议保留人工复核通道，健康信息使用明确边界、依法依规。可迁移到核保失败挽留场景：AI识别风险等级与拒保原因，按等级触发人工话术精准介入——AI兜效率，人工兜情感。</p>
-<span class="src">📎 <a href="https://finance.sina.com.cn/money/bank/2026-11-27/doc-inkaewtz3098569.shtml">新浪财经（带病体保险创新研究报告2026）</a> · 2026-11-27</span>
+<div class="it-title">1. 5万沉睡私域用户激活：先诊断流失原因，再分层精准触达 <span class="tag">续保经营</span></div>
+<p>某保险机构对5万沉睡私域用户的复盘：对未续保用户抽样一对一私聊后，发现流失原因集中于三类——<b>对产品缺乏了解、对价格存在异议、服务体验不够理想</b>。对应动作：策划"回归保障"主题活动，向未续保用户精准推送个性化内容；对"条款看不懂"流失的家长用户，安排专业顾问用通俗语言重讲条款，降低理解门槛，进而激活流失用户并叠加交叉投保目标。</p>
+<div class="sowhat"><b>So What：</b>续保经营的常规动作是"到期前提醒"，但激活的关键前置步骤是"先诊断再触达"——流失原因没分层就群发，等于对已流失用户二次施压。可落地的最小闭环：抽样20-30个未续保用户私聊→归因三分类→按原因匹配内容（讲条款/给对比/给权益）→两周后看回流率。</div>
+<div class="src">📎 <a href="https://www.opp2.com?p=364891" target="_blank">青瓜传媒</a> · 2026年</div>
 </div>
 <div class="item">
-<b>② 私域资产公司化：续保率才是私域的核心KPI</b>
-<p>某区域财险2000+代理人案例：客户统一沉淀企微客户库，代理人离职自动交接客户（此前离职带走客户比例达32%），沟通内容自动存档满足合规，获客成本950元/有效客户，续保率基线仅56%。</p>
-<span class="sow">💡 So What：私域运营的核心指标不是加粉量，而是「客户资产留存率+续保率」——客户关系属于公司而非个人，是私域2.0的分界线。</span>
-<span class="src">📎 <a href="https://college.wshoto.com/a/309519.html">微盛·企微管家</a> · 2026</span>
+<div class="it-title">2. 私域2.0的分层纪律：无差别群发伤体验，"直播+答疑+1v1"组合跑通转化 <span class="tag">私域运营</span></div>
+<p>互联网保险私域复盘指出：私域2.0阶段核心是精细化运营——未经用户分层打磨、不按行为动机规划的群发只会伤害私域体验；有效路径是权威老师直播授课建立信任、群内小助手专业答疑强化权威性、再引导预约1v1顾问完成转化。</p>
+<div class="sowhat"><b>So What：</b>呼应续保率/M13留存指标：私域的价值不在触达频次而在触达精度——按生命周期（新客/续保前/沉默/理赔后）分层配置内容，比拉新群发更能守住存量盘子的留存基本盘。</div>
+<div class="src">📎 <a href="https://www.woshipm.com/marketing/5818569.html" target="_blank">人人都是产品经理</a> · 2026年 ｜ <a href="https://zhuanlan.zhihu.com/p/425934225" target="_blank">圈量SCRM·保险私域案例</a></div>
 </div>
 </div>
 
-<div class="card">
+<div class="section">
 <h2>📐 精算小课堂</h2>
 <div class="item">
-<b>短期健康险赔付率为何「低位徘徊」——两个隐性杠杆</b>
-<p>① 费用结构：百万医疗险高度依赖互联网流量渠道，获客成本、渠道费用、运营支出占比高，综合成本率被费用端吃掉，账面赔付率被持续挤压；② 定价安全边际：短期产品「一年期+可调费率」的经营特征使险企定价普遍预留安全边际，进一步拉低账面赔付率。</p>
-<span class="sow">💡 So What：评估短期健康险经营质量必须看「赔付率+费用率=综合成本率」组合——赔付率低不等于赚钱（可能只是定价保守），赔付率管控也不能只盯理赔端：费用投放效率与定价边际释放同样是可操作的杠杆。定期用经验费率回溯（分类费率/经验费率/整合费率）检验定价充足性，才能判断边际是否可以有序释放给产品性价比。</span>
-<span class="src">📎 <a href="https://www.21jingji.com/article/20260323/herald/5168b0249c3f96e32cf972ca4853aba9.html">21经济网</a> · 2026-03-23 ｜ <a href="https://yxbwk.njournal.sdu.edu.cn/CN/10.6040/j.issn.1671-7554.0.2018.1016">山东大学学报（健康保险精算方法体系）</a></span>
+<div class="it-title">创新药责任的定价链条：从117个药品成本表到一个责任模块的费率</div>
+<p>11月10日中国精算师协会发布行业首份《商业健康保险药品保障成本表》，覆盖肿瘤、罕见病、慢性病等领域<b>117个药品</b>，为创新药保障夯实定价基础。创新药责任的标准定价链条可拆成四步：</p>
+<div style="background:#3d2b1f;color:#f5ead9;border-radius:10px;padding:14px 16px;font-size:14px;margin:12px 0;line-height:2.1;">
+① <b>风险人群</b>：目标病种患病率 × 保单人群结构<br>
+② <b>用药渗透率</b>：适应症人群对目录药品的实际使用比例（受价格、可及性、临床指南影响）<br>
+③ <b>年治疗成本</b>：单药年费用 × 保障比例（报销上限/免赔额截断后）<br>
+④ <b>预期赔率</b> = ① × ② × ③ ÷ 人均保费 → 得到责任级定价因子
+</div>
+<p>浙江惠民保"特药15万上限"与沪惠保"获赔超1000元即算既往症"，本质都是在③④环节做风险截断，只是截断位置不同：前者切<b>单一案件峰值</b>（保留带病体可保可赔），后者切<b>既往症人群入场</b>（牺牲可保性换赔付率）。参照2025年短期健康险综合赔付率行业中位数<b>近42%</b>、超六成险企不足50%的格局——创新药责任放开会抬升赔付率中枢，定价端必须同步做渗透率假设的动态回溯，避免"赔穿后临时收责任"的被动。</p>
+<div class="sowhat"><b>So What：</b>评估任何"免健告/带病可赔"产品时，先问三个精算问题：渗透率假设基于什么经验数据？单一药品有没有峰值截断？既往症/进展责任的边界画在哪里——答案决定了这款产品是"普惠创新"还是"逆选择定时炸弹"。</div>
+<div class="src">📎 <a href="https://c.m.163.com/news/a/LBJPQJK50514CQIE.html" target="_blank">网易·精算师协会药品保障成本表发布</a> · 2026-11-12 ｜ <a href="https://finance.sina.com.cn/roll/2026-03-06/doc-inhpzzup2525909.shtml" target="_blank">新浪财经·2025短期健康险赔付率</a> · 2026-03-06</div>
 </div>
 </div>
 
-<footer>
-<p>Hermes 出品 · 生成时间 2026-11-29 11:00 CST</p>
-<p>本报告基于公开信息整理，数据与观点标注于各条来源，仅供内部学习参考，不构成任何投资建议。</p>
-</footer>
+<div class="footer">
+Hermes 出品 · 生成时间 2026-11-30 11:00 (CST)<br>
+数据与观点均标注来源，仅供参考，不构成投资或投保建议<br>
+覆盖监管/政策/产品/渠道/用户运营/精算 · 每日更新
 </div>
 
+</div>
 <script>
-var F="-apple-system, PingFang SC, Microsoft YaHei, sans-serif";
-Chart.defaults.font.family=F;
-new Chart(document.getElementById("c1"),{type:"bar",data:{labels:["原保费收入","赔款给付支出","财产险公司保费","人身险公司保费(推算)"],datasets:[{label:"金额（万亿元）",data:[5.26,1.94,1.40,3.86],backgroundColor:["#c4956a","#e8d5c0","#a9825e","#dfc3a5"],borderRadius:8}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},title:{display:true,text:"2026年前三季度保险业关键指标（万亿元）",color:"#6b5b4f",font:{size:14}}},scales:{y:{beginAtZero:true,grid:{color:"#efe7da"},ticks:{color:"#6b5b4f"}},x:{grid:{display:false},ticks:{color:"#3d2b1f",font:{size:11}}}}}});
-new Chart(document.getElementById("c2"),{type:"bar",data:{labels:["用过AI保险服务","遇到模板化AI回答","AI拒保后先找人工","愿意AI与人工配合"],datasets:[{label:"占比（%）",data:[75.8,34.5,54.1,94.6],backgroundColor:["#c4956a","#dfc3a5","#a9825e","#e8d5c0"],borderRadius:8}]},options:{indexAxis:"y",responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},title:{display:true,text:"带病体用户AI保险服务调研（水滴研究院 2026-11）",color:"#6b5b4f",font:{size:14}}},scales:{x:{beginAtZero:true,max:100,grid:{color:"#efe7da"},ticks:{color:"#6b5b4f"}},y:{grid:{display:false},ticks:{color:"#3d2b1f",font:{size:11}}}}}});
+new Chart(document.getElementById('chart1'),{type:'bar',data:{labels:['原保费收入','赔款与给付','手续费及佣金','行业总资产','寿险及长健准备金'],datasets:[{data:[0.9,3.9,-5.2,8.0,12.7],backgroundColor:['rgba(196,149,106,0.85)','rgba(196,100,90,0.85)','rgba(140,170,120,0.85)','rgba(196,149,106,0.55)','rgba(196,149,106,0.55)'],borderRadius:6}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>ctx.parsed.y+'%'}}},scales:{y:{grid:{color:'#e0d6c8'},ticks:{callback:v=>v+'%'}},x:{grid:{display:false},ticks:{font:{size:10.5}}}}}});
+new Chart(document.getElementById('chart2'),{type:'bar',data:{labels:['累计推出','正常运营','累计停售','年内新增','年内停售'],datasets:[{data:[325,196,129,6,18],backgroundColor:['rgba(196,149,106,0.55)','rgba(196,149,106,0.9)','rgba(196,100,90,0.7)','rgba(140,170,120,0.85)','rgba(196,100,90,0.85)'],borderRadius:6}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{grid:{color:'#e0d6c8'}},x:{grid:{display:false},ticks:{font:{size:10.5}}}}}});
 </script>
 </body>
 </html>
